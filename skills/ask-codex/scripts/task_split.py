@@ -60,7 +60,10 @@ def main():
     since = parse_ts(args.since) if args.since else None
     if since is None:
         humans = [r for r in records if is_human(r) and r.get("timestamp")]
-        since = parse_ts(humans[-1]["timestamp"]) if humans else datetime.min.replace(tzinfo=timezone.utc)
+        stamped = [r for r in records if r.get("timestamp")]
+        # No typed user message (e.g. a session started by another session): count from the transcript's start.
+        since = (parse_ts(humans[-1]["timestamp"]) if humans
+                 else parse_ts(stamped[0]["timestamp"]) if stamped else datetime.min.replace(tzinfo=timezone.utc))
     seen, claude = set(), 0
     for r in records:
         msg = r.get("message") or {}
