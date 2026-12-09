@@ -119,6 +119,10 @@ Kung walang `--transcript`, ginagamit ang pinakabagong transcript (puwedeng iban
 - Bawal ang secrets (passwords, API keys, tokens, private client data) sa Codex prompt, kasi napupunta ito sa OpenAI.
 - Approval mo muna bago ang bawat paid image run.
 
+## License
+
+MIT. Libre itong gamitin, kopyahin at baguhin, basta kasama ang copyright notice. Tingnan ang `LICENSE`.
+
 ## Privacy
 
 Ang `ledger.jsonl` ay sarili mong usage history (oras, tokens, mode lang, walang prompt text). Naka-`.gitignore` ito. Huwag itong i-share.
