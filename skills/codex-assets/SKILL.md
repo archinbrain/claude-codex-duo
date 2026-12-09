@@ -1,6 +1,6 @@
 ---
 name: codex-assets
-description: Have Codex's image tool (OpenAI gpt-image-2 through Codex's own imagegen script, or Codex's built-in image tool on your ChatGPT plan) make images, icons, banners or illustrations for a project, with the user's explicit approval before every paid run. Use when the user asks for generated assets, images or icons, "magpagawa kay Codex ng image", or "/codex-assets".
+description: Have Codex's image tool (OpenAI gpt-image-2 through Codex's own imagegen script, or Codex's built-in image tool on your ChatGPT plan) make images, icons, banners or illustrations for a project, with the user's explicit approval before every paid run. Use when the user asks for generated assets, images or icons, "have Codex make an image", or "/codex-assets".
 ---
 
 # Codex assets: images and icons with your approval
@@ -22,7 +22,7 @@ Before EVERY image generation, ask the user which route to use and wait for the 
   - shape is square, wide or tall only, with no exact size or quality control;
   - accepts only a PNG that Codex names AND that was created during that run.
 
-Ask once per batch, for example: "API o ChatGPT plan para sa 3 images na ito?" Show the count and the purpose. Never pick the route yourself, even if the plan route looks free.
+Ask once per batch, for example: "API or ChatGPT plan for these 3 images?" Show the count and the purpose. Never pick the route yourself, even if the plan route looks free.
 
 Plan route:
 ```

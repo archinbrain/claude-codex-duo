@@ -1,6 +1,6 @@
 ---
 name: deep-review
-description: Bug-hunting review before anything ships. A model that did not build the work (Codex reviews Claude's work) finds bugs, security holes and breaks with real users; fixes are checked again round after round until both reviewers agree nothing serious is left. Use before every release, deploy, merge or hand-off, after a big change, or when the user says "deep review", "i-review nang malalim", or "/deep-review". Run it before completeness-review.
+description: Bug-hunting review before anything ships. A model that did not build the work (Codex reviews Claude's work) finds bugs, security holes and breaks with real users; fixes are checked again round after round until both reviewers agree nothing serious is left. Use before every release, deploy, merge or hand-off, after a big change, or when the user says "deep review", "review this thoroughly", or "/deep-review". Run it before completeness-review.
 ---
 
 # Deep review (bug hunt)

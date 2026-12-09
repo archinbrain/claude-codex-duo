@@ -1,6 +1,6 @@
 ---
 name: ask-codex
-description: Use your spare Codex usage (OpenAI, through the Codex CLI and your ChatGPT login) from inside Claude Code without switching apps. Codex acts as reviewer, reader and drafter, never as builder. Use it before calling work done (second-opinion code review and QA pass), to read big diffs/logs first, for research, and for second opinions on security or architecture plans. Also use it when the user says "ask Codex", "ipa-Codex", "ipa-review kay Codex" or "/ask-codex".
+description: Use your spare Codex usage (OpenAI, through the Codex CLI and your ChatGPT login) from inside Claude Code without switching apps. Codex acts as reviewer, reader and drafter, never as builder. Use it before calling work done (second-opinion code review and QA pass), to read big diffs/logs first, for research, and for second opinions on security or architecture plans. Also use it when the user says "ask Codex", "have Codex review this" or "/ask-codex".
 ---
 
 # Ask Codex

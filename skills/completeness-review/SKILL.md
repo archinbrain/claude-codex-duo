@@ -1,6 +1,6 @@
 ---
 name: completeness-review
-description: Find what is MISSING, not what is broken. Walk every step a real user needs from the brief and confirm it exists and works end to end; build whatever is missing. Use after deep-review and before calling any feature, release or install "done", or when the user says "completeness review", "kumpleto na ba", or "/completeness-review".
+description: Find what is MISSING, not what is broken. Walk every step a real user needs from the brief and confirm it exists and works end to end; build whatever is missing. Use after deep-review and before calling any feature, release or install "done", or when the user says "completeness review", "is anything missing", or "/completeness-review".
 ---
 
 # Completeness review
